@@ -1,0 +1,22 @@
+# Local downloaded corpus
+sources/originals/manifest.json
+sources/originals/raw-html/
+sources/originals/text/
+
+# Internal development notes
+AGENTS.md
+CONTEXT.md
+docs/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.log
+
